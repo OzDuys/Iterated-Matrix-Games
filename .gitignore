@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.zip
+.venv/
+
+# Keep report and figures, ignore model weights
+results/*.zip
+results/*.json
